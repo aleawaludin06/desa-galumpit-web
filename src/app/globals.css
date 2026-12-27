@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #faf7f2;
+  --color-surface: #ffffff;
+  --color-sand: #f2ece0;
+  --color-sand-strong: #e8dfd0;
+  --color-forest: #1f4433;
+  --color-forest-deep: #153024;
+  --color-forest-soft: #e6f0ea;
+  --color-sage: #4a6b5b;
+  --color-gold: #c49a45;
+  --color-gold-deep: #8d681f;
+  --color-gold-soft: #f6eedb;
+  --color-ink: #1d231f;
+  --color-muted: #5d625a;
+  --color-line: #e4dbcc;
+
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-lora), Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: #c49a4533;
+    color: #153024;
+  }
+}
+
+/* Soft card shadow tuned for warm earth-tone surfaces */
+.shadow-earth {
+  box-shadow: 0 10px 30px -16px rgba(21, 48, 36, 0.14);
+}
+
+.shadow-earth-lg {
+  box-shadow: 0 20px 50px -24px rgba(21, 48, 36, 0.22);
+}
+
+/* Scrollbar subtle styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f2ece0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7bba6;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a3957f;
+}
